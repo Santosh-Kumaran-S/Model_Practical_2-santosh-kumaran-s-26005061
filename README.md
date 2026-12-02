@@ -1,4 +1,4 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# Design and Draft the given 2D Sketches in modelling software.
 ## Date: 02/12/2026
 ## Reg.NO: 26005061
 ## AIM
